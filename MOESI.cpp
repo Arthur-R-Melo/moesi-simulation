@@ -39,7 +39,7 @@ bool snoopSupplies(State cur, BusOp op) {
         return cur == M || cur == O || cur == E; // envia a linha
     }
 
-    return false; // BUS_RDWR e BUS_WR não enviam a linha
+    return false; // BUS_WR não envia a linha
 }
 
 bool needsWriteback(State s) {
