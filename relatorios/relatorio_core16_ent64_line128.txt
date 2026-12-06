@@ -1,0 +1,158 @@
+Op 0 | Core 9 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->E
+Op 1 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->E
+Op 2 | Core 7 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C2:E->S | CACHE-TO-CACHE
+Op 3 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C2:S->S C7:S->S
+Op 4 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C2:S->I C7:S->I
+Op 5 | Core 4 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C0:M->O | CACHE-TO-CACHE
+Op 6 | Core 2 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C0:O->I C4:S->I | CACHE-TO-CACHE
+Op 7 | Core 9 (W) | HIT | Linha: 1 | Tag: 0x800C | Proc: E->M
+Op 8 | Core 13 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C9:M->O | CACHE-TO-CACHE
+Op 9 | Core 4 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 10 | Core 6 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 11 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C4:O->O C6:S->S | CACHE-TO-CACHE
+Op 12 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C2:S->S C4:O->O C6:S->S | CACHE-TO-CACHE
+Op 13 | Core 4 (R) | HIT | Linha: 0 | Tag: 0x800C | Proc: O->O
+Op 14 | Core 2 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C1:S->I C4:O->I C6:S->I
+Op 15 | Core 8 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C9:O->O C13:S->S | CACHE-TO-CACHE
+Op 16 | Core 7 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 17 | Core 14 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C8:S->S C9:O->O C13:S->S | CACHE-TO-CACHE
+Op 18 | Core 12 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C8:S->S C9:O->O C13:S->S C14:S->S | CACHE-TO-CACHE
+Op 19 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C7:M->O | CACHE-TO-CACHE
+Op 20 | Core 13 (W) | HIT | Linha: 1 | Tag: 0x800C | Proc: S->M | Snoop: C8:S->I C9:O->I C12:S->I C14:S->I
+Op 21 | Core 9 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C13:M->O | CACHE-TO-CACHE
+Op 22 | Core 10 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C9:S->S C13:O->O | CACHE-TO-CACHE
+Op 23 | Core 4 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C3:S->I C7:O->I | CACHE-TO-CACHE
+Op 24 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C4:M->I | CACHE-TO-CACHE
+Op 25 | Core 13 (R) | HIT | Linha: 1 | Tag: 0x800C | Proc: O->O
+Op 26 | Core 10 (W) | HIT | Linha: 1 | Tag: 0x800C | Proc: S->M | Snoop: C9:S->I C13:O->I
+Op 27 | Core 4 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C1:M->O | CACHE-TO-CACHE
+Op 28 | Core 1 (R) | HIT | Linha: 0 | Tag: 0x800C | Proc: O->O
+Op 29 | Core 12 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C10:M->I | CACHE-TO-CACHE
+Op 30 | Core 12 (R) | HIT | Linha: 1 | Tag: 0x800C | Proc: M->M
+Op 31 | Core 8 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C12:M->I | CACHE-TO-CACHE
+Op 32 | Core 6 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C1:O->I C4:S->I | CACHE-TO-CACHE
+Op 33 | Core 3 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C6:M->I | CACHE-TO-CACHE
+Op 34 | Core 7 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C3:M->O | CACHE-TO-CACHE
+Op 35 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C3:O->O C7:S->S | CACHE-TO-CACHE
+Op 36 | Core 7 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C0:S->I C3:O->I
+Op 37 | Core 14 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C8:M->I | CACHE-TO-CACHE
+Op 38 | Core 10 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C14:M->O | CACHE-TO-CACHE
+Op 39 | Core 12 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C10:S->I C14:O->I | CACHE-TO-CACHE
+Op 40 | Core 4 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C7:M->I | CACHE-TO-CACHE
+Op 41 | Core 11 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C12:M->O | CACHE-TO-CACHE
+Op 42 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 43 | Core 15 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C11:S->S C12:O->O | CACHE-TO-CACHE
+Op 44 | Core 12 (R) | HIT | Linha: 1 | Tag: 0x800C | Proc: O->O
+Op 45 | Core 6 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C3:S->S C4:O->O | CACHE-TO-CACHE
+Op 46 | Core 5 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C3:S->S C4:O->O C6:S->S | CACHE-TO-CACHE
+Op 47 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C3:S->I C4:O->I C5:S->I C6:S->I | CACHE-TO-CACHE
+Op 48 | Core 9 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C11:S->I C12:O->I C15:S->I | CACHE-TO-CACHE
+Op 49 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C0:M->I | CACHE-TO-CACHE
+Op 50 | Core 11 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C9:M->I | CACHE-TO-CACHE
+Op 51 | Core 5 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C1:M->I | CACHE-TO-CACHE
+Op 52 | Core 13 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C11:M->I | CACHE-TO-CACHE
+Op 53 | Core 9 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C13:M->O | CACHE-TO-CACHE
+Op 54 | Core 14 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C9:S->S C13:O->O | CACHE-TO-CACHE
+Op 55 | Core 7 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C5:M->O | CACHE-TO-CACHE
+Op 56 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C5:O->O C7:S->S | CACHE-TO-CACHE
+Op 57 | Core 6 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C1:S->I C5:O->I C7:S->I | CACHE-TO-CACHE
+Op 58 | Core 6 (R) | HIT | Linha: 0 | Tag: 0x800C | Proc: M->M
+Op 59 | Core 13 (R) | HIT | Linha: 1 | Tag: 0x800C | Proc: O->O
+Op 60 | Core 14 (W) | HIT | Linha: 1 | Tag: 0x800C | Proc: S->M | Snoop: C9:S->I C13:O->I
+Op 61 | Core 12 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C14:M->I | CACHE-TO-CACHE
+Op 62 | Core 10 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C12:M->I | CACHE-TO-CACHE
+Op 63 | Core 8 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C10:M->O | CACHE-TO-CACHE
+Op 64 | Core 6 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: M->M
+Op 65 | Core 13 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C8:S->I C10:O->I | CACHE-TO-CACHE
+Op 66 | Core 12 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C13:M->O | CACHE-TO-CACHE
+Op 67 | Core 15 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C12:S->I C13:O->I | CACHE-TO-CACHE
+Op 68 | Core 3 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C6:M->I | CACHE-TO-CACHE
+Op 69 | Core 14 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C15:M->O | CACHE-TO-CACHE
+Op 70 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C3:M->O | CACHE-TO-CACHE
+Op 71 | Core 7 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C2:S->I C3:O->I | CACHE-TO-CACHE
+Op 72 | Core 6 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C7:M->O | CACHE-TO-CACHE
+Op 73 | Core 14 (W) | HIT | Linha: 1 | Tag: 0x800C | Proc: S->M | Snoop: C15:O->I
+Op 74 | Core 15 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C14:M->O | CACHE-TO-CACHE
+Op 75 | Core 13 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C14:O->O C15:S->S | CACHE-TO-CACHE
+Op 76 | Core 9 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C13:S->I C14:O->I C15:S->I | CACHE-TO-CACHE
+Op 77 | Core 11 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C9:M->O | CACHE-TO-CACHE
+Op 78 | Core 4 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C6:S->S C7:O->O | CACHE-TO-CACHE
+Op 79 | Core 6 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C4:S->I C7:O->I
+Op 80 | Core 14 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C9:O->O C11:S->S | CACHE-TO-CACHE
+Op 81 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C6:M->O | CACHE-TO-CACHE
+Op 82 | Core 12 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C9:O->I C11:S->I C14:S->I | CACHE-TO-CACHE
+Op 83 | Core 7 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C12:M->O | CACHE-TO-CACHE
+Op 84 | Core 15 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C7:S->I C12:O->I | CACHE-TO-CACHE
+Op 85 | Core 13 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C15:M->I | CACHE-TO-CACHE
+Op 86 | Core 7 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C13:M->I | CACHE-TO-CACHE
+Op 87 | Core 10 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C7:M->O | CACHE-TO-CACHE
+Op 88 | Core 11 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C7:O->I C10:S->I | CACHE-TO-CACHE
+Op 89 | Core 2 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C0:S->I C6:O->I | CACHE-TO-CACHE
+Op 90 | Core 2 (R) | HIT | Linha: 0 | Tag: 0x800C | Proc: M->M
+Op 91 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 92 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C0:M->O | CACHE-TO-CACHE
+Op 93 | Core 3 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C0:O->I
+Op 94 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C3:M->O | CACHE-TO-CACHE
+Op 95 | Core 9 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C11:M->O | CACHE-TO-CACHE
+Op 96 | Core 10 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C9:S->I C11:O->I | CACHE-TO-CACHE
+Op 97 | Core 2 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C0:S->I C3:O->I | CACHE-TO-CACHE
+Op 98 | Core 4 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 99 | Core 5 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 100 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C4:O->O C5:S->S | CACHE-TO-CACHE
+Op 101 | Core 3 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C4:O->I C5:S->I
+Op 102 | Core 8 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C10:M->I | CACHE-TO-CACHE
+Op 103 | Core 8 (R) | HIT | Linha: 1 | Tag: 0x800C | Proc: M->M
+Op 104 | Core 15 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C8:M->O | CACHE-TO-CACHE
+Op 105 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C3:M->I | CACHE-TO-CACHE
+Op 106 | Core 9 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C8:O->I C15:S->I | CACHE-TO-CACHE
+Op 107 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C0:M->I | CACHE-TO-CACHE
+Op 108 | Core 5 (W) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->M | Snoop: C1:M->I | CACHE-TO-CACHE
+Op 109 | Core 11 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C9:M->O | CACHE-TO-CACHE
+Op 110 | Core 8 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C9:O->I C11:S->I | CACHE-TO-CACHE
+Op 111 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C5:M->O | CACHE-TO-CACHE
+Op 112 | Core 10 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C8:M->O | CACHE-TO-CACHE
+Op 113 | Core 11 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C8:O->I C10:S->I | CACHE-TO-CACHE
+Op 114 | Core 10 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C11:M->I | CACHE-TO-CACHE
+Op 115 | Core 11 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C10:M->O | CACHE-TO-CACHE
+Op 116 | Core 8 (R) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->S | Snoop: C10:O->O C11:S->S | CACHE-TO-CACHE
+Op 117 | Core 11 (W) | HIT | Linha: 1 | Tag: 0x800C | Proc: S->M | Snoop: C8:S->I C10:O->I
+Op 118 | Core 8 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C11:M->I | CACHE-TO-CACHE
+Op 119 | Core 14 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C8:M->I | CACHE-TO-CACHE
+Op 120 | Core 1 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C5:O->I
+Op 121 | Core 15 (W) | MISS | Linha: 1 | Tag: 0x800C | Proc: I->M | Snoop: C14:M->I | CACHE-TO-CACHE
+Op 122 | Core 5 (R) | MISS | Linha: 0 | Tag: 0x800C | Proc: I->S | Snoop: C1:M->O | CACHE-TO-CACHE
+Op 123 | Core 5 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: S->M | Snoop: C1:O->I
+Op 124 | Core 15 (R) | MISS | Linha: 2 | Tag: 0x800C | Proc: I->E
+Op 125 | Core 15 (W) | HIT | Linha: 2 | Tag: 0x800C | Proc: E->M
+Op 126 | Core 5 (R) | HIT | Linha: 0 | Tag: 0x800C | Proc: M->M
+Op 127 | Core 5 (W) | HIT | Linha: 0 | Tag: 0x800C | Proc: M->M
+
+========================================
+RESUMO DA SIMULACAO (MOESI)
+Cores: 16 | Entradas: 64 | Linha: 128B
+========================================
+Total de acessos: 128
+Total de hits: 27
+Total de misses: 101
+Taxa de erro (Miss Rate) geral: 78.91%
+Taxa de erro por core:
+  Core 0: 87.50% (7/8)
+  Core 1: 75.00% (6/8)
+  Core 2: 75.00% (6/8)
+  Core 3: 75.00% (6/8)
+  Core 4: 87.50% (7/8)
+  Core 5: 62.50% (5/8)
+  Core 6: 62.50% (5/8)
+  Core 7: 87.50% (7/8)
+  Core 8: 87.50% (7/8)
+  Core 9: 87.50% (7/8)
+  Core 10: 87.50% (7/8)
+  Core 11: 87.50% (7/8)
+  Core 12: 75.00% (6/8)
+  Core 13: 62.50% (5/8)
+  Core 14: 75.00% (6/8)
+  Core 15: 87.50% (7/8)
+Total de write-backs: 0
+Total de invalidacoes forcadas: 98
+Total de transferencias cache-to-cache: 97
+Violacoes de invariante: 0

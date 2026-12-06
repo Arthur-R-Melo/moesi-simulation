@@ -1,0 +1,150 @@
+Op 0 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->E
+Op 1 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C2:E->S | CACHE-TO-CACHE
+Op 2 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C2:S->S C3:S->S
+Op 3 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:S->S C2:S->S C3:S->S
+Op 4 | Core 5 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->E
+Op 5 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C1:S->I C2:S->I C3:S->I
+Op 6 | Core 5 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: E->M
+Op 7 | Core 6 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C5:M->O | CACHE-TO-CACHE
+Op 8 | Core 7 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C5:O->O C6:S->S | CACHE-TO-CACHE
+Op 9 | Core 4 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C5:O->O C6:S->S C7:S->S | CACHE-TO-CACHE
+Op 10 | Core 7 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: S->M | Snoop: C4:S->I C5:O->I C6:S->I
+Op 11 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: M->M
+Op 12 | Core 2 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C0:M->I | CACHE-TO-CACHE
+Op 13 | Core 7 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 14 | Core 7 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 15 | Core 4 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C7:M->I | CACHE-TO-CACHE
+Op 16 | Core 7 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 17 | Core 5 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:O->O C7:S->S | CACHE-TO-CACHE
+Op 18 | Core 4 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->O
+Op 19 | Core 4 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->M | Snoop: C5:S->I C7:S->I
+Op 20 | Core 5 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C4:M->I | CACHE-TO-CACHE
+Op 21 | Core 7 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C5:M->I | CACHE-TO-CACHE
+Op 22 | Core 4 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C7:M->O | CACHE-TO-CACHE
+Op 23 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 24 | Core 5 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:S->S C7:O->O | CACHE-TO-CACHE
+Op 25 | Core 5 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: S->M | Snoop: C4:S->I C7:O->I
+Op 26 | Core 4 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C5:M->I | CACHE-TO-CACHE
+Op 27 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C1:M->I | CACHE-TO-CACHE
+Op 28 | Core 5 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 29 | Core 7 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:O->O C5:S->S | CACHE-TO-CACHE
+Op 30 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:M->O | CACHE-TO-CACHE
+Op 31 | Core 6 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C4:O->I C5:S->I C7:S->I | CACHE-TO-CACHE
+Op 32 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:O->O C2:S->S | CACHE-TO-CACHE
+Op 33 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->O
+Op 34 | Core 7 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C6:M->I | CACHE-TO-CACHE
+Op 35 | Core 4 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C7:M->O | CACHE-TO-CACHE
+Op 36 | Core 2 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C0:O->I C1:S->I
+Op 37 | Core 6 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:S->S C7:O->O | CACHE-TO-CACHE
+Op 38 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 39 | Core 3 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C0:M->I | CACHE-TO-CACHE
+Op 40 | Core 6 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: S->M | Snoop: C4:S->I C7:O->I
+Op 41 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C3:M->I | CACHE-TO-CACHE
+Op 42 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C1:M->O | CACHE-TO-CACHE
+Op 43 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C1:O->O C3:S->S | CACHE-TO-CACHE
+Op 44 | Core 1 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->O
+Op 45 | Core 1 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->M | Snoop: C2:S->I C3:S->I
+Op 46 | Core 3 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C1:M->I | CACHE-TO-CACHE
+Op 47 | Core 4 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C6:M->I | CACHE-TO-CACHE
+Op 48 | Core 2 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C3:M->I | CACHE-TO-CACHE
+Op 49 | Core 7 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 50 | Core 4 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->O
+Op 51 | Core 4 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->M | Snoop: C7:S->I
+Op 52 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C2:M->O | CACHE-TO-CACHE
+Op 53 | Core 5 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C4:M->I | CACHE-TO-CACHE
+Op 54 | Core 4 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C5:M->O | CACHE-TO-CACHE
+Op 55 | Core 2 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->O
+Op 56 | Core 2 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->M | Snoop: C3:S->I
+Op 57 | Core 3 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 58 | Core 6 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:S->S C5:O->O | CACHE-TO-CACHE
+Op 59 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C3:M->O | CACHE-TO-CACHE
+Op 60 | Core 5 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->O
+Op 61 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C3:O->I
+Op 62 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: M->M
+Op 63 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: M->M
+Op 64 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:M->O | CACHE-TO-CACHE
+Op 65 | Core 5 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->M | Snoop: C4:S->I C6:S->I
+Op 66 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:O->O C1:S->S | CACHE-TO-CACHE
+Op 67 | Core 5 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 68 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:O->O C1:S->S C3:S->S | CACHE-TO-CACHE
+Op 69 | Core 5 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 70 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->O
+Op 71 | Core 7 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C5:M->I | CACHE-TO-CACHE
+Op 72 | Core 3 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C0:O->I C1:S->I C2:S->I
+Op 73 | Core 4 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C7:M->I | CACHE-TO-CACHE
+Op 74 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C3:M->I | CACHE-TO-CACHE
+Op 75 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C0:M->I | CACHE-TO-CACHE
+Op 76 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C1:M->O | CACHE-TO-CACHE
+Op 77 | Core 7 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 78 | Core 5 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:O->O C7:S->S | CACHE-TO-CACHE
+Op 79 | Core 2 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C0:S->I C1:O->I | CACHE-TO-CACHE
+Op 80 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C2:M->O | CACHE-TO-CACHE
+Op 81 | Core 7 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: S->M | Snoop: C4:O->I C5:S->I
+Op 82 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C1:S->S C2:O->O | CACHE-TO-CACHE
+Op 83 | Core 6 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C7:M->I | CACHE-TO-CACHE
+Op 84 | Core 7 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C6:M->O | CACHE-TO-CACHE
+Op 85 | Core 2 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->O
+Op 86 | Core 2 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: O->M | Snoop: C1:S->I C3:S->I
+Op 87 | Core 6 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->O
+Op 88 | Core 7 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: S->M | Snoop: C6:O->I
+Op 89 | Core 6 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C7:M->I | CACHE-TO-CACHE
+Op 90 | Core 7 (R) | MISS | Linha: 2 | Tag: 0x10018 | Proc: I->E
+Op 91 | Core 4 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C6:M->O | CACHE-TO-CACHE
+Op 92 | Core 6 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->O
+Op 93 | Core 3 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 94 | Core 5 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C4:S->I C6:O->I | CACHE-TO-CACHE
+Op 95 | Core 4 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C5:M->I | CACHE-TO-CACHE
+Op 96 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C3:M->I | CACHE-TO-CACHE
+Op 97 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C0:M->I | CACHE-TO-CACHE
+Op 98 | Core 3 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C1:M->O | CACHE-TO-CACHE
+Op 99 | Core 7 (W) | HIT | Linha: 2 | Tag: 0x10018 | Proc: E->M
+Op 100 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C1:O->O C3:S->S | CACHE-TO-CACHE
+Op 101 | Core 5 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 102 | Core 6 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C4:O->I C5:S->I | CACHE-TO-CACHE
+Op 103 | Core 6 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 104 | Core 5 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C6:M->I | CACHE-TO-CACHE
+Op 105 | Core 3 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C0:S->I C1:O->I
+Op 106 | Core 6 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C5:M->I | CACHE-TO-CACHE
+Op 107 | Core 3 (R) | HIT | Linha: 0 | Tag: 0x10018 | Proc: M->M
+Op 108 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C3:M->O | CACHE-TO-CACHE
+Op 109 | Core 1 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C3:O->I
+Op 110 | Core 0 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C1:M->I | CACHE-TO-CACHE
+Op 111 | Core 6 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 112 | Core 6 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 113 | Core 6 (R) | HIT | Linha: 1 | Tag: 0x10018 | Proc: M->M
+Op 114 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:M->O | CACHE-TO-CACHE
+Op 115 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C0:O->O C1:S->S | CACHE-TO-CACHE
+Op 116 | Core 4 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C6:M->O | CACHE-TO-CACHE
+Op 117 | Core 6 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: O->M | Snoop: C4:S->I
+Op 118 | Core 4 (W) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->M | Snoop: C6:M->I | CACHE-TO-CACHE
+Op 119 | Core 1 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C0:O->I C2:S->I
+Op 120 | Core 3 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C1:M->I | CACHE-TO-CACHE
+Op 121 | Core 3 (R) | MISS | Linha: 1 | Tag: 0x10018 | Proc: I->S | Snoop: C4:M->O | CACHE-TO-CACHE
+Op 122 | Core 1 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C3:M->O | CACHE-TO-CACHE
+Op 123 | Core 2 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C1:S->I C3:O->I | CACHE-TO-CACHE
+Op 124 | Core 3 (W) | HIT | Linha: 1 | Tag: 0x10018 | Proc: S->M | Snoop: C4:O->I
+Op 125 | Core 1 (W) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->M | Snoop: C2:M->I | CACHE-TO-CACHE
+Op 126 | Core 2 (R) | MISS | Linha: 0 | Tag: 0x10018 | Proc: I->S | Snoop: C1:M->O | CACHE-TO-CACHE
+Op 127 | Core 2 (W) | HIT | Linha: 0 | Tag: 0x10018 | Proc: S->M | Snoop: C1:O->I
+
+========================================
+RESUMO DA SIMULACAO (MOESI)
+Cores: 8 | Entradas: 32 | Linha: 128B
+========================================
+Total de acessos: 128
+Total de hits: 45
+Total de misses: 83
+Taxa de erro (Miss Rate) geral: 64.84%
+Taxa de erro por core:
+  Core 0: 56.25% (9/16)
+  Core 1: 75.00% (12/16)
+  Core 2: 62.50% (10/16)
+  Core 3: 75.00% (12/16)
+  Core 4: 75.00% (12/16)
+  Core 5: 62.50% (10/16)
+  Core 6: 50.00% (8/16)
+  Core 7: 62.50% (10/16)
+Total de write-backs: 0
+Total de invalidacoes forcadas: 80
+Total de transferencias cache-to-cache: 78
+Violacoes de invariante: 0

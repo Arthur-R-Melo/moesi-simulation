@@ -1,0 +1,146 @@
+Op 0 | Core 2 (R) | MISS | Linha: 2 | Tag: 0x20030 | Proc: I->E
+Op 1 | Core 3 (R) | MISS | Linha: 3 | Tag: 0x20030 | Proc: I->E
+Op 2 | Core 1 (R) | MISS | Linha: 1 | Tag: 0x20030 | Proc: I->E
+Op 3 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: E->M
+Op 4 | Core 0 (R) | MISS | Linha: 0 | Tag: 0x20030 | Proc: I->E
+Op 5 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: E->M
+Op 6 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: E->M
+Op 7 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 8 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 9 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 10 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 11 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 12 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: E->M
+Op 13 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 14 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 15 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 16 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 17 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 18 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 19 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 20 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 21 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 22 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 23 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 24 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 25 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 26 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 27 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 28 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 29 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 30 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 31 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 32 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 33 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 34 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 35 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 36 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 37 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 38 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 39 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 40 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 41 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 42 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 43 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 44 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 45 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 46 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 47 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 48 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 49 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 50 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 51 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 52 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 53 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 54 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 55 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 56 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 57 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 58 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 59 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 60 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 61 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 62 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 63 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 64 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 65 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 66 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 67 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 68 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 69 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 70 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 71 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 72 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 73 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 74 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 75 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 76 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 77 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 78 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 79 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 80 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 81 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 82 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 83 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 84 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 85 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 86 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 87 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 88 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 89 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 90 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 91 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 92 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 93 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 94 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 95 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 96 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 97 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 98 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 99 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 100 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 101 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 102 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 103 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 104 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 105 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 106 | Core 2 (R) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 107 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 108 | Core 2 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: M->M
+Op 109 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 110 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 111 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 112 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 113 | Core 3 (R) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 114 | Core 1 (R) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 115 | Core 3 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: M->M
+Op 116 | Core 1 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: M->M
+Op 117 | Core 3 (R) | MISS | Linha: 4 | Tag: 0x20030 | Proc: I->E
+Op 118 | Core 2 (R) | MISS | Linha: 3 | Tag: 0x20030 | Proc: I->S | Snoop: C3:M->O | CACHE-TO-CACHE
+Op 119 | Core 2 (W) | HIT | Linha: 3 | Tag: 0x20030 | Proc: S->M | Snoop: C3:O->I
+Op 120 | Core 1 (R) | MISS | Linha: 2 | Tag: 0x20030 | Proc: I->S | Snoop: C2:M->O | CACHE-TO-CACHE
+Op 121 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 122 | Core 1 (W) | HIT | Linha: 2 | Tag: 0x20030 | Proc: S->M | Snoop: C2:O->I
+Op 123 | Core 3 (W) | HIT | Linha: 4 | Tag: 0x20030 | Proc: E->M
+Op 124 | Core 0 (R) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 125 | Core 0 (W) | HIT | Linha: 0 | Tag: 0x20030 | Proc: M->M
+Op 126 | Core 0 (R) | MISS | Linha: 1 | Tag: 0x20030 | Proc: I->S | Snoop: C1:M->O | CACHE-TO-CACHE
+Op 127 | Core 0 (W) | HIT | Linha: 1 | Tag: 0x20030 | Proc: S->M | Snoop: C1:O->I
+
+========================================
+RESUMO DA SIMULACAO (MOESI)
+Cores: 4 | Entradas: 32 | Linha: 64B
+========================================
+Total de acessos: 128
+Total de hits: 120
+Total de misses: 8
+Taxa de erro (Miss Rate) geral: 6.25%
+Taxa de erro por core:
+  Core 0: 6.25% (2/32)
+  Core 1: 6.25% (2/32)
+  Core 2: 6.25% (2/32)
+  Core 3: 6.25% (2/32)
+Total de write-backs: 0
+Total de invalidacoes forcadas: 3
+Total de transferencias cache-to-cache: 3
+Violacoes de invariante: 0
