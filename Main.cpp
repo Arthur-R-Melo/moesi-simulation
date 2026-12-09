@@ -11,37 +11,38 @@
 #include "Utils.hpp"
 #include "Simulator.hpp"
 
-namespace fs = std::filesystem;
+using namespace std;
+namespace fs = filesystem;
 
 int main() { 
-    std::vector<int> coreConfigs = {4, 8, 16}; // Cria os vetores de 4, 8 ou 16 cores
-    std::vector<int> entryConfigs = {16, 32, 64}; // Cria os vetores de 16, 32 ou 64 entradas
-    std::vector<int> lineConfigs = {64, 128}; // Cria os vetores de linhas com 64 ou 128 bytes
+    vector<int> coreConfigs = {4, 8, 16}; // Cria os vetores de 4, 8 ou 16 cores
+    vector<int> entryConfigs = {16, 32, 64}; // Cria os vetores de 16, 32 ou 64 entradas
+    vector<int> lineConfigs = {64, 128}; // Cria os vetores de linhas com 64 ou 128 bytes
 
     fs::create_directories("relatorios"); // Cria a pasta de relatorios, para organizar melhor os arquivos
 
-    std::ofstream csvFile("relatorios/resumo_geral.csv"); // Cria o arquivo de resumo geral para facilitar a busca dos dados
+    ofstream csvFile("relatorios/resumo_geral.csv"); // Cria o arquivo de resumo geral para facilitar a busca dos dados
     csvFile << "Cores,Entradas,Linha_Bytes,Acessos,Hits,Misses,Miss_Rate_Pct,WriteBacks,Invalidacoes,Cache_To_Cache,Violacoes_Invariante\n";
 
     for (int cores : coreConfigs) { // Leitura dos arquivos de trace
-        std::string inputFile = "cores/core" + std::to_string(cores) + ".txt";
-        std::vector<Access> trace;
-        std::string error;
+        string inputFile = "cores/core" + to_string(cores) + ".txt";
+        vector<Access> trace;
+        string error;
 
         if (!loadTrace(inputFile, cores, trace, error)) {
-            std::cerr << "Erro: " << error << "\n";
+            cerr << "Erro: " << error << "\n";
             continue;
         }
 
         for (int entries : entryConfigs) { // Combinacoes de cache e execucao
             for (int lineSize : lineConfigs) {
-                std::string outName = "relatorios/relatorio_core" + std::to_string(cores) +
-                                      "_ent" + std::to_string(entries) +
-                                      "_line" + std::to_string(lineSize) + ".txt";
+                string outName = "relatorios/relatorio_core" + to_string(cores) +
+                                      "_ent" + to_string(entries) +
+                                      "_line" + to_string(lineSize) + ".txt";
 
-                std::ofstream outFile(outName);
+                ofstream outFile(outName);
                 if (!outFile.is_open()) {
-                    std::cerr << "Erro ao criar " << outName << "\n";
+                    cerr << "Erro ao criar " << outName << "\n";
                     continue;
                 }
 
@@ -72,11 +73,13 @@ int main() {
 
                 csvFile << cores << "," << entries << "," << lineSize << ","
                         << stats.accesses << "," << stats.hits << "," << stats.misses << ","
-                        << std::fixed << std::setprecision(2) << stats.missRate() << ","
+                        << fixed << setprecision(2) << stats.missRate() << ","
                         << stats.writebacks << "," << stats.invalidations << ","
                         << stats.cacheToCache << "," << stats.invariantViolations << "\n";
 
-                std::cout << "Gerado: " << outName
+                cout << "Gerado: " << outName
+                          << " | Hits: " << stats.hits
+                          << " | Misses: " << stats.misses
                           << " | Miss Rate: " << pct(stats.missRate())
                           << " | WBs: " << stats.writebacks
                           << " | Invs: " << stats.invalidations << "\n";
